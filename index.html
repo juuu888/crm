@@ -1,0 +1,174 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Características de los sistemas CRM</title> 
+  
+  <!-- Importar fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+  <style> 
+    :root {
+      --pastel-pink: #ffd1dc;
+      --pastel-blue: #d4f1f4;
+      --pastel-purple: #e2d1f9;
+      --pastel-green: #d1f2eb;
+      --text-color: #5d5d5d;
+      --white: rgba(255, 255, 255, 0.8);
+    }
+
+    body { 
+      background: linear-gradient(135deg, #fdfcfb 0%, #e2d1f9 100%);
+      font-family: 'Quicksand', sans-serif;
+      color: var(--text-color);
+      margin: 0;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    } 
+
+    h1 {
+      font-family: 'Bubblegum Sans', cursive;
+      font-size: 3rem;
+      color: #b388eb;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.05);
+      margin-bottom: 30px;
+      animation: bounceIn 1s ease;
+    }
+
+    /* Contenedor de la tabla con efecto Glassmorphism */
+    .table-container {
+      width: 90%;
+      max-width: 900px;
+      background: var(--white);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      animation: slideUp 0.8s ease-out;
+    }
+
+    table { 
+      width: 100%; 
+      border-collapse: separate; 
+      border-spacing: 0 15px; 
+    } 
+
+    th { 
+      font-family: 'Bubblegum Sans', cursive;
+      font-size: 1.4rem;
+      color: #7d8cc4;
+      padding: 15px;
+      border-bottom: 2px solid var(--pastel-blue);
+    } 
+
+    td { 
+      padding: 20px; 
+      background: #ffffff;
+      border-radius: 15px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    } 
+
+    tr:hover td {
+      transform: scale(1.02);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .crm-name {
+      font-weight: 600;
+      color: #ff85a1;
+      font-size: 1.2rem;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    b {
+      color: #72a1e5;
+    }
+
+    img { 
+      max-width: 300px; 
+      border-radius: 20px;
+      margin: 40px 0;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      transition: 0.5s;
+    } 
+
+    img:hover {
+      transform: rotate(3deg) scale(1.1);
+    }
+
+    footer {
+      font-family: 'Bubblegum Sans', cursive;
+      font-size: 1.2rem;
+      color: #aaa;
+      margin-top: 20px;
+    }
+
+    /* Animaciones */
+    @keyframes bounceIn {
+      0% { transform: scale(0.5); opacity: 0; }
+      70% { transform: scale(1.05); opacity: 1; }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      td, th { display: block; width: 100%; box-sizing: border-box; }
+      th { text-align: center; }
+    }
+  </style> 
+</head> 
+<body> 
+
+  <h1>Características CRM</h1> 
+    
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr> 
+          <th>CRM</th> 
+          <th>Funciones Clave</th> 
+        </tr> 
+      </thead>
+      <tbody>
+        <tr> 
+          <td style="border-left: 8px solid var(--pastel-pink);">
+            <span class="crm-name">Freshsales</span>
+          </td>
+          <td> 
+            <b>IA Integrada:</b> Automatización de procesos inteligentes.<br>
+            <b>Adaptabilidad:</b> Enfoques personalizados por industria.<br>
+            <b>Gestión 360:</b> Centralización de contactos y preferencias.
+          </td> 
+        </tr> 
+        <tr> 
+          <td style="border-left: 8px solid var(--pastel-blue);">
+            <span class="crm-name">Zoho CRM</span>
+          </td>
+          <td> 
+            <b>Fuerza de Ventas:</b> Automatización de leads y cuentas.<br>
+            <b>Omnicanalidad:</b> Email, chat y redes en un solo lugar.<br>
+            <b>Analítica:</b> Informes detallados en tiempo real.
+          </td> 
+        </tr> 
+      </tbody>
+    </table> 
+  </div>
+
+  <img src="imagencrm.jpg" alt="Ilustración CRM"> 
+    
+  <footer>¡Gracias por visitar nuestra página web! ✨</footer> 
+
+</body> 
+</html>
